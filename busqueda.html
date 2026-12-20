@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Explora el catálogo completo de libros de ciencia ficción y fantasía de BookQuest. Filtra por título, autor o saga con envío gratis desde 35 €.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Tipografias: Lora (encabezados) e Inter (cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Lora:wght@600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 enlazado antes de la hoja de estilos propia -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Hoja de estilos propia -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <title>Catálogo de libros de ciencia ficción y fantasía — BookQuest</title>
+</head>
+<body class="page-layout">
+  <!-- Enlace oculto para saltar la cabecera con teclado -->
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ========================================================
+       CABECERA COMUN
+       ======================================================== -->
+  <header class="site-header">
+    <div class="site-header__inner contenedor">
+      <!-- Grupo izquierdo: Boton menu movil + Logo -->
+      <div class="site-header__brand-group">
+        <button
+          type="button"
+          class="icon-btn site-header__menu-btn"
+          id="menu-toggle"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="main-nav">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="index.html" class="brand-logo">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 6.5C2 5.7 2.7 5 3.5 5H8a4 4 0 0 1 4 4v10a3 3 0 0 0-3-3H3.5A1.5 1.5 0 0 1 2 14.5v-8z"></path>
+            <path d="M22 6.5C22 5.7 21.3 5 20.5 5H16a4 4 0 0 0-4 4v10a3 3 0 0 1 3-3h5.5a1.5 1.5 0 0 0 1.5-1.5v-8z"></path>
+            <path d="M12 2l.7 2.1L14.8 4.8l-2.1.7L12 7.6l-.7-2.1-2.1-.7 2.1-.7L12 2z" fill="currentColor" stroke="none"></path>
+          </svg>
+          <span>BookQuest</span>
+        </a>
+      </div>
+
+      <!-- Menu de navegacion principal -->
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="nav__link">Inicio</a></li>
+          <li><a href="busqueda.html" class="nav__link nav__link--active" aria-current="page">Catálogo</a></li>
+          <li><a href="producto.html" class="nav__link">Destacado</a></li>
+          <li><a href="index.html#club-lectura" class="nav__link">Club de lectura</a></li>
+        </ul>
+
+        <!-- Buscador dentro del menu desplegable en movil -->
+        <form action="busqueda.html" method="get" class="mobile-search-form" role="search">
+          <label for="mobile-search" class="visually-hidden">Buscar libros por título o autor</label>
+          <input
+            type="search"
+            id="mobile-search"
+            name="q"
+            class="mobile-search-form__input"
+            placeholder="Buscar título o autor...">
+          <button type="submit" class="mobile-search-form__btn" aria-label="Buscar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+      </nav>
+
+      <!-- Acciones de cabecera -->
+      <div class="site-header__actions">
+        <form action="busqueda.html" method="get" class="search-form" role="search">
+          <label for="header-search" class="visually-hidden">Buscar libros por título o autor</label>
+          <input
+            type="search"
+            id="header-search"
+            name="q"
+            class="search-form__input"
+            placeholder="Buscar título o autor...">
+          <button type="submit" class="search-form__btn" aria-label="Buscar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+
+        <!-- Selector de idioma semantico -->
+        <nav class="lang-switch" aria-label="Selector de idioma">
+          <a href="#es" class="lang-switch__item lang-switch__item--active" aria-current="true">ES</a>
+          <span class="lang-switch__sep" aria-hidden="true">|</span>
+          <a href="#en" class="lang-switch__item" lang="en" hreflang="en">EN</a>
+        </nav>
+
+        <!-- Boton modo oscuro con estado aria-pressed -->
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Activar modo oscuro"
+          aria-pressed="false"
+          title="Cambiar tema claro/oscuro">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Carrito con badge de Bootstrap -->
+        <a href="producto.html#comprar" class="cart-btn" id="cart-link" aria-label="Carrito de la compra, 3 artículos">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-btn__label">Carrito</span>
+          <span class="badge rounded-pill badge-bookquest" id="cart-count">3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================
+       CONTENIDO PRINCIPAL: PAGINA DE BUSQUEDA
+       ======================================================== -->
+  <main class="main-content section" id="contenido-principal">
+    <div class="contenedor">
+
+      <!-- Migas de pan de Bootstrap -->
+      <nav aria-label="Ruta de navegación" class="bq-breadcrumb-nav">
+        <ol class="breadcrumb bq-breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Catálogo y búsqueda</li>
+        </ol>
+      </nav>
+
+      <header class="search-header">
+        <h1 class="page-title">Catálogo de libros de ciencia ficción y fantasía</h1>
+        <p class="meta-text">Explora nuestra selección disponible en librería.</p>
+
+        <!-- Barra de busqueda de pagina con etiqueta visible y validacion -->
+        <form action="busqueda.html" method="get" class="search-page-form" id="page-search-form" role="search" novalidate>
+          <label for="page-search" class="search-page-form__label">Buscar en el catálogo</label>
+          <div class="search-page-form__row">
+            <input
+              type="search"
+              id="page-search"
+              name="q"
+              class="search-page-form__input"
+              value="ciencia ficción y fantasía"
+              placeholder="Escribe título, autor o saga..."
+              aria-describedby="search-error">
+            <button type="submit" class="btn btn-bookquest">Buscar</button>
+          </div>
+          <p id="search-error" class="form-error" role="alert" hidden></p>
+        </form>
+      </header>
+
+      <!-- Alerta informativa de Bootstrap -->
+      <div class="alert bq-alert" role="status">
+        Mostrando <strong>6 resultados</strong> para <em>«ciencia ficción y fantasía»</em>. Envío gratuito a partir de 35 €.
+      </div>
+
+      <!-- Contenedor Flexbox de resultados -->
+      <section class="search-results" aria-label="Listado de libros encontrados">
+        <article class="result-card">
+          <a href="producto.html" class="book-card__cover-link result-card__cover-link">
+            <img
+              src="img/dune.jpg"
+              alt="Portada de Dune Edición Coleccionista de Frank Herbert"
+              class="book-cover result-card__cover"
+              width="130"
+              height="195">
+          </a>
+          <div class="result-card__body">
+            <span class="badge badge-genre">Ciencia Ficción</span>
+            <h2 class="book-card__title">
+              <a href="producto.html" class="book-card__title-link">Dune (Ed. Coleccionista)</a>
+            </h2>
+            <p class="book-card__author">Frank Herbert</p>
+            <p class="result-card__desc">Tapa dura · 784 págs. Clásico imprescindible sobre el planeta desértico Arrakis y la especia melange.</p>
+            <div class="result-card__footer">
+              <span class="price-tag">22,90 €</span>
+              <a href="producto.html" class="btn btn-bookquest btn-sm">
+                Ver ficha<span class="visually-hidden"> de Dune (Ed. Coleccionista)</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="result-card">
+          <a href="producto.html" class="book-card__cover-link result-card__cover-link">
+            <img
+              src="img/el-camino-de-los-reyes.jpg"
+              alt="Portada de El camino de los reyes de Brandon Sanderson"
+              class="book-cover result-card__cover"
+              width="130"
+              height="195">
+          </a>
+          <div class="result-card__body">
+            <span class="badge badge-genre">Fantasía Épica</span>
+            <h2 class="book-card__title">
+              <a href="producto.html" class="book-card__title-link">El camino de los reyes</a>
+            </h2>
+            <p class="book-card__author">Brandon Sanderson</p>
+            <p class="result-card__desc">Tapa dura · 1.200 págs. Primer volumen de El Archivo de las Tormentas, una saga monumental.</p>
+            <div class="result-card__footer">
+              <span class="price-tag">29,90 €</span>
+              <a href="producto.html" class="btn btn-bookquest btn-sm">
+                Ver ficha<span class="visually-hidden"> de El camino de los reyes</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="result-card">
+          <a href="producto.html" class="book-card__cover-link result-card__cover-link">
+            <img
+              src="img/el-nombre-del-viento.jpg"
+              alt="Portada de El nombre del viento de Patrick Rothfuss"
+              class="book-cover result-card__cover"
+              width="130"
+              height="195">
+          </a>
+          <div class="result-card__body">
+            <span class="badge badge-genre">Fantasía</span>
+            <h2 class="book-card__title">
+              <a href="producto.html" class="book-card__title-link">El nombre del viento</a>
+            </h2>
+            <p class="book-card__author">Patrick Rothfuss</p>
+            <p class="result-card__desc">Tapa dura · 880 págs. La historia de Kvothe: músico, mendigo, ladrón, estudiante, mago y leyenda.</p>
+            <div class="result-card__footer">
+              <span class="price-tag">24,90 €</span>
+              <a href="producto.html" class="btn btn-bookquest btn-sm">
+                Ver ficha<span class="visually-hidden"> de El nombre del viento</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="result-card">
+          <a href="producto.html" class="book-card__cover-link result-card__cover-link">
+            <img
+              src="img/sistemas-criticos.jpg"
+              alt="Portada de Sistemas críticos de Martha Wells"
+              class="book-cover result-card__cover"
+              width="130"
+              height="195">
+          </a>
+          <div class="result-card__body">
+            <span class="badge badge-genre">Ciencia Ficción</span>
+            <h2 class="book-card__title">
+              <a href="producto.html" class="book-card__title-link">Sistemas críticos</a>
+            </h2>
+            <p class="book-card__author">Martha Wells</p>
+            <p class="result-card__desc">Rústica · 176 págs. Diarios de Matabot #1: humor mordaz y acción trepidante en el espacio profundo.</p>
+            <div class="result-card__footer">
+              <span class="price-tag">16,50 €</span>
+              <a href="producto.html" class="btn btn-bookquest btn-sm">
+                Ver ficha<span class="visually-hidden"> de Sistemas críticos</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="result-card">
+          <a href="producto.html" class="book-card__cover-link result-card__cover-link">
+            <img
+              src="img/hyperion.jpg"
+              alt="Portada de Hyperion de Dan Simmons"
+              class="book-cover result-card__cover"
+              width="130"
+              height="195">
+          </a>
+          <div class="result-card__body">
+            <span class="badge badge-genre">Clásico Ciencia Ficción</span>
+            <h2 class="book-card__title">
+              <a href="producto.html" class="book-card__title-link">Hyperion</a>
+            </h2>
+            <p class="book-card__author">Dan Simmons</p>
+            <p class="result-card__desc">Tapa dura · 624 págs. Siete peregrinos narran su historia camino de las misteriosas Tumbas del Tiempo.</p>
+            <div class="result-card__footer">
+              <span class="price-tag">24,00 €</span>
+              <a href="producto.html" class="btn btn-bookquest btn-sm">
+                Ver ficha<span class="visually-hidden"> de Hyperion</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="result-card">
+          <a href="producto.html" class="book-card__cover-link result-card__cover-link">
+            <img
+              src="img/el-problema-tres-cuerpos.jpg"
+              alt="Portada de El problema de los tres cuerpos de Cixin Liu"
+              class="book-cover result-card__cover"
+              width="130"
+              height="195">
+          </a>
+          <div class="result-card__body">
+            <span class="badge badge-genre">Ciencia Ficción</span>
+            <h2 class="book-card__title">
+              <a href="producto.html" class="book-card__title-link">El problema de los tres cuerpos</a>
+            </h2>
+            <p class="book-card__author">Cixin Liu</p>
+            <p class="result-card__desc">Rústica · 416 págs. Premio Hugo a la mejor novela: ciencia ficción dura y primer contacto extraterrestre.</p>
+            <div class="result-card__footer">
+              <span class="price-tag">21,90 €</span>
+              <a href="producto.html" class="btn btn-bookquest btn-sm">
+                Ver ficha<span class="visually-hidden"> de El problema de los tres cuerpos</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ========================================================
+       PIE DE PAGINA COMUN
+       ======================================================== -->
+  <footer class="site-footer">
+    <div class="contenedor">
+      <div class="site-footer__grid">
+        <div class="site-footer__col">
+          <a href="index.html" class="brand-logo site-footer__logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 6.5C2 5.7 2.7 5 3.5 5H8a4 4 0 0 1 4 4v10a3 3 0 0 0-3-3H3.5A1.5 1.5 0 0 1 2 14.5v-8z"></path>
+              <path d="M22 6.5C22 5.7 21.3 5 20.5 5H16a4 4 0 0 0-4 4v10a3 3 0 0 1 3-3h5.5a1.5 1.5 0 0 0 1.5-1.5v-8z"></path>
+              <path d="M12 2l.7 2.1L14.8 4.8l-2.1.7L12 7.6l-.7-2.1-2.1-.7 2.1-.7L12 2z" fill="currentColor" stroke="none"></path>
+            </svg>
+            <span>BookQuest</span>
+          </a>
+          <p class="site-footer__text">
+            Librería independiente especializada en literatura de fantasía, ciencia ficción y encuentros lectores en Almería.
+          </p>
+        </div>
+
+        <div class="site-footer__col">
+          <h2 class="site-footer__heading">Contacto</h2>
+          <address class="site-footer__address">
+            <p>C/ de los Lectores, 14 · 04001 Almería</p>
+            <p><a href="mailto:hola@bookquest.es" class="site-footer__link">hola@bookquest.es</a></p>
+            <p><a href="tel:+34950123456" class="site-footer__link">Tel: 950 123 456</a></p>
+          </address>
+        </div>
+
+        <div class="site-footer__col">
+          <h2 class="site-footer__heading">Síguenos</h2>
+          <p class="site-footer__text">Novedades y calendario del club en redes:</p>
+          <div class="social-row">
+            <a href="https://instagram.com" class="social-circle" aria-label="Instagram de BookQuest" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://x.com" class="social-circle" aria-label="X de BookQuest" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4l11.733 16h4.267l-11.733-16z"></path>
+                <path d="M4 20l6.768-6.768m2.46-2.46L20 4"></path>
+              </svg>
+            </a>
+            <a href="https://youtube.com" class="social-circle" aria-label="YouTube de BookQuest" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 BookQuest · Todos los derechos reservados</p>
+        <p>Aviso legal · Política de privacidad · Envíos y devoluciones</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script propio -->
+  <script src="js/main.js"></script>
+</body>
+</html>

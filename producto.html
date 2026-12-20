@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Compra Dune (Edición Coleccionista) de Frank Herbert en tapa dura en BookQuest. Envío 24/48h o recogida gratis en nuestra librería en Almería.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Tipografias: Lora (encabezados) e Inter (cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Lora:wght@600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 enlazado antes de la hoja de estilos propia -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Hoja de estilos propia -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <title>Dune (Edición Coleccionista) — Libros de ciencia ficción | BookQuest</title>
+
+  <!-- Datos estructurados JSON-LD de producto para buscadores -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "Dune (Edición Coleccionista)",
+    "image": "https://anthos711.github.io/diw3/img/dune.jpg",
+    "description": "Edición coleccionista en tapa dura de Dune de Frank Herbert (784 páginas), con mapa ilustrado a doble página y apéndices completos.",
+    "sku": "978-84-17347-62-8",
+    "gtin13": "9788417347628",
+    "brand": {
+      "@type": "Brand",
+      "name": "Nova"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://anthos711.github.io/diw3/producto.html",
+      "priceCurrency": "EUR",
+      "price": "22.90",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  }
+  </script>
+</head>
+<body class="page-layout">
+  <!-- Enlace oculto para saltar la cabecera con teclado -->
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ========================================================
+       CABECERA COMUN
+       ======================================================== -->
+  <header class="site-header">
+    <div class="site-header__inner contenedor">
+      <!-- Grupo izquierdo: Boton menu movil + Logo -->
+      <div class="site-header__brand-group">
+        <button
+          type="button"
+          class="icon-btn site-header__menu-btn"
+          id="menu-toggle"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="main-nav">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="index.html" class="brand-logo">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 6.5C2 5.7 2.7 5 3.5 5H8a4 4 0 0 1 4 4v10a3 3 0 0 0-3-3H3.5A1.5 1.5 0 0 1 2 14.5v-8z"></path>
+            <path d="M22 6.5C22 5.7 21.3 5 20.5 5H16a4 4 0 0 0-4 4v10a3 3 0 0 1 3-3h5.5a1.5 1.5 0 0 0 1.5-1.5v-8z"></path>
+            <path d="M12 2l.7 2.1L14.8 4.8l-2.1.7L12 7.6l-.7-2.1-2.1-.7 2.1-.7L12 2z" fill="currentColor" stroke="none"></path>
+          </svg>
+          <span>BookQuest</span>
+        </a>
+      </div>
+
+      <!-- Menu de navegacion principal -->
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="nav__link">Inicio</a></li>
+          <li><a href="busqueda.html" class="nav__link">Catálogo</a></li>
+          <li><a href="producto.html" class="nav__link nav__link--active" aria-current="page">Destacado</a></li>
+          <li><a href="index.html#club-lectura" class="nav__link">Club de lectura</a></li>
+        </ul>
+
+        <!-- Buscador dentro del menu desplegable en movil -->
+        <form action="busqueda.html" method="get" class="mobile-search-form" role="search">
+          <label for="mobile-search" class="visually-hidden">Buscar libros por título o autor</label>
+          <input
+            type="search"
+            id="mobile-search"
+            name="q"
+            class="mobile-search-form__input"
+            placeholder="Buscar título o autor...">
+          <button type="submit" class="mobile-search-form__btn" aria-label="Buscar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+      </nav>
+
+      <!-- Acciones de cabecera -->
+      <div class="site-header__actions">
+        <form action="busqueda.html" method="get" class="search-form" role="search">
+          <label for="header-search" class="visually-hidden">Buscar libros por título o autor</label>
+          <input
+            type="search"
+            id="header-search"
+            name="q"
+            class="search-form__input"
+            placeholder="Buscar título o autor...">
+          <button type="submit" class="search-form__btn" aria-label="Buscar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+
+        <!-- Selector de idioma semantico -->
+        <nav class="lang-switch" aria-label="Selector de idioma">
+          <a href="#es" class="lang-switch__item lang-switch__item--active" aria-current="true">ES</a>
+          <span class="lang-switch__sep" aria-hidden="true">|</span>
+          <a href="#en" class="lang-switch__item" lang="en" hreflang="en">EN</a>
+        </nav>
+
+        <!-- Boton modo oscuro con estado aria-pressed -->
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Activar modo oscuro"
+          aria-pressed="false"
+          title="Cambiar tema claro/oscuro">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Carrito con badge de Bootstrap -->
+        <a href="producto.html#comprar" class="cart-btn" id="cart-link" aria-label="Carrito de la compra, 3 artículos">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-btn__label">Carrito</span>
+          <span class="badge rounded-pill badge-bookquest" id="cart-count">3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================
+       CONTENIDO PRINCIPAL: FICHA DE PRODUCTO
+       ======================================================== -->
+  <main class="main-content section" id="contenido-principal">
+    <div class="contenedor">
+
+      <!-- Migas de pan de Bootstrap -->
+      <nav aria-label="Ruta de navegación" class="bq-breadcrumb-nav">
+        <ol class="breadcrumb bq-breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item"><a href="busqueda.html">Ciencia Ficción</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Dune (Edición Coleccionista)</li>
+        </ol>
+      </nav>
+
+      <!-- Layout principal de la ficha con CSS Grid -->
+      <article class="product-grid" id="comprar">
+
+        <!-- Portada -->
+        <div class="product-grid__media">
+          <img
+            src="img/dune.jpg"
+            alt="Portada de Dune Edición Coleccionista de Frank Herbert, tapa dura en tonos cobre y arena, clásico de los libros de ciencia ficción"
+            class="book-cover product-grid__img"
+            width="300"
+            height="450">
+        </div>
+
+        <!-- Informacion, precio, CTA y caracteristicas -->
+        <div class="product-grid__info">
+          <div class="product-header">
+            <span class="badge badge-genre">Ciencia Ficción · Clásico</span>
+            <h1 class="page-title">Dune (Edición Coleccionista)</h1>
+            <p class="product-header__author">Frank Herbert</p>
+          </div>
+
+          <div class="product-price-bar">
+            <span class="product-price-bar__amount">22,90 €</span>
+            <span class="stock-pill"><span aria-hidden="true">●</span> En stock · Envío 24/48h</span>
+          </div>
+
+          <div class="product-cta-group">
+            <button type="button" class="btn btn-bookquest btn-lg product-cta-group__btn" id="add-to-cart-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+              Añadir al carrito
+            </button>
+            <p class="meta-text">Recogida gratuita en nuestra librería de Almería</p>
+          </div>
+
+          <!-- Region aria-live para confirmar acciones del carrito -->
+          <p id="cart-feedback" class="cart-feedback" role="status" aria-live="polite"></p>
+
+          <section class="product-synopsis" aria-labelledby="sinopsis-title">
+            <h2 id="sinopsis-title" class="subsection-title">Sinopsis y detalles de este clásico de libros de ciencia ficción</h2>
+            <p class="body-text">
+              En el desértico planeta Arrakis, único lugar del universo donde se produce la especia melange, la Casa Atreides asume un feudo rodeado de intrigas políticas, profecías ancestrales y gusanos de arena gigantes. Esta edición especial de coleccionista incluye mapa ilustrado a doble página y apéndices completos.
+            </p>
+            <p class="body-text product-synopsis__link">
+              <a href="busqueda.html" class="text-link">Explorar más libros de ciencia ficción en nuestro catálogo</a>
+            </p>
+          </section>
+
+          <!-- Caracteristicas del libro -->
+          <section class="specs-box" aria-labelledby="specs-title">
+            <h2 id="specs-title" class="subsection-title">Características del libro</h2>
+            <dl class="specs-grid">
+              <div class="spec-item">
+                <dt class="spec-item__label">Editorial</dt>
+                <dd class="spec-item__value">Nova</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-item__label">Páginas</dt>
+                <dd class="spec-item__value">784 págs.</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-item__label">Encuadernación</dt>
+                <dd class="spec-item__value">Tapa dura con sobrecubierta</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-item__label">ISBN</dt>
+                <dd class="spec-item__value">978-84-17347-62-8</dd>
+              </div>
+            </dl>
+          </section>
+
+          <!-- Acordeon de Bootstrap para informacion de envio y club -->
+          <div class="accordion bq-accordion" id="productAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingEnvio">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEnvio" aria-expanded="false" aria-controls="collapseEnvio">
+                  Envíos, recogida en tienda y devoluciones
+                </button>
+              </h2>
+              <div id="collapseEnvio" class="accordion-collapse collapse" aria-labelledby="headingEnvio" data-bs-parent="#productAccordion">
+                <div class="accordion-body">
+                  Envío estándar gratuito a partir de 35 € (24/48h laborables). También puedes reservar online y recogerlo gratis el mismo día en C/ de los Lectores, 14 (Almería). Devoluciones gratuitas durante 30 días.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingClub">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseClub" aria-expanded="false" aria-controls="collapseClub">
+                  ¿Pertenece al Club de Lectura BookQuest?
+                </button>
+              </h2>
+              <div id="collapseClub" class="accordion-collapse collapse" aria-labelledby="headingClub" data-bs-parent="#productAccordion">
+                <div class="accordion-body">
+                  Sí. Con la compra de cualquier edición seleccionada en tienda física o web recibes un marcapáginas exclusivo y acceso prioritario a las charlas mensuales.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </article>
+    </div>
+  </main>
+
+  <!-- ========================================================
+       PIE DE PAGINA COMUN
+       ======================================================== -->
+  <footer class="site-footer">
+    <div class="contenedor">
+      <div class="site-footer__grid">
+        <div class="site-footer__col">
+          <a href="index.html" class="brand-logo site-footer__logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 6.5C2 5.7 2.7 5 3.5 5H8a4 4 0 0 1 4 4v10a3 3 0 0 0-3-3H3.5A1.5 1.5 0 0 1 2 14.5v-8z"></path>
+              <path d="M22 6.5C22 5.7 21.3 5 20.5 5H16a4 4 0 0 0-4 4v10a3 3 0 0 1 3-3h5.5a1.5 1.5 0 0 0 1.5-1.5v-8z"></path>
+              <path d="M12 2l.7 2.1L14.8 4.8l-2.1.7L12 7.6l-.7-2.1-2.1-.7 2.1-.7L12 2z" fill="currentColor" stroke="none"></path>
+            </svg>
+            <span>BookQuest</span>
+          </a>
+          <p class="site-footer__text">
+            Librería independiente especializada en literatura de fantasía, ciencia ficción y encuentros lectores en Almería.
+          </p>
+        </div>
+
+        <div class="site-footer__col">
+          <h2 class="site-footer__heading">Contacto</h2>
+          <address class="site-footer__address">
+            <p>C/ de los Lectores, 14 · 04001 Almería</p>
+            <p><a href="mailto:hola@bookquest.es" class="site-footer__link">hola@bookquest.es</a></p>
+            <p><a href="tel:+34950123456" class="site-footer__link">Tel: 950 123 456</a></p>
+          </address>
+        </div>
+
+        <div class="site-footer__col">
+          <h2 class="site-footer__heading">Síguenos</h2>
+          <p class="site-footer__text">Novedades y calendario del club en redes:</p>
+          <div class="social-row">
+            <a href="https://instagram.com" class="social-circle" aria-label="Instagram de BookQuest" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://x.com" class="social-circle" aria-label="X de BookQuest" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4l11.733 16h4.267l-11.733-16z"></path>
+                <path d="M4 20l6.768-6.768m2.46-2.46L20 4"></path>
+              </svg>
+            </a>
+            <a href="https://youtube.com" class="social-circle" aria-label="YouTube de BookQuest" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 BookQuest · Todos los derechos reservados</p>
+        <p>Aviso legal · Política de privacidad · Envíos y devoluciones</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script propio -->
+  <script src="js/main.js"></script>
+</body>
+</html>
